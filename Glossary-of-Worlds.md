@@ -1,4 +1,4 @@
-_**Most of these areas are indefinite in size. Rather than being in the same world, these are in their own layer. **_
+**Most of these areas are indefinite in size.**
 
 # The root:
 * The Grasslands:
