@@ -1,0 +1,1 @@
+Units follow a path determined by you, just like in a Tower Defence game.
