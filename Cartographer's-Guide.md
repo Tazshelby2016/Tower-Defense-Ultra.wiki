@@ -1,7 +1,7 @@
-- Sprite's size should be Power of Two, where 1 tile equals 1 meter, and 1/4 of a tile equals 1 meter of height. Afterward, place it with its tileset in the corresponding area.
+- Sprite's size should be square sized, where 1 tile equals 1 meter, and 1/4 of a tile equals 1 meter of height. Afterward, place it with its tileset in the corresponding area.
   - Tileset definition
     - Wall
-      - The highest of the structural layers, these are above the floor level.
+      - The highest of the structural layers, wall tiles are above the floor level.
     - Floor
       - The middle structural layer, which the game plays on.
     - Platform
